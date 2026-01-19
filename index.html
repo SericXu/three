@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Three.js</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Three.js 核心库 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <!-- 轨道控制器 -->
+  <!-- <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.138.3/examples/js/postprocessing/EffectComposer.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.138.3/examples/js/postprocessing/RenderPass.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.138.3/examples/js/postprocessing/UnrealBloomPass.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.138.3/examples/js/postprocessing/ShaderPass.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.138.3/examples/js/shaders/CopyShader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.138.3/examples/js/shaders/FXAAShader.js"></script> -->
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.138.3/examples/js/utils/BufferGeometryUtils.js"></script>
+
+  <!-- Stats.js 性能监控 -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/libs/stats.min.js"></script>
+
+  <!-- 算法级优化 - InstancedMesh -->
+  <!-- <script type="module" src="js/optimizedParticle.js"></script> -->
+
+  <!-- GPU级优化 - 着色器实现 -->
+  <script type="module" src="js/gpuParticle.js"></script>
+
+  <!-- 内存级优化 - 对象池和复用 -->
+  <!-- <script type="module" src="js/objectPool.js"></script> -->
+
+  <!-- 内存级优化 - 对象池和复用 -->
+  <script type="module" src="js/performance.js"></script>
+</body>
+
+</html>
